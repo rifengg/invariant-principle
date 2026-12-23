@@ -1,7 +1,7 @@
 ---
 name: invariant-principle
 description: Replace multiple one-off solutions with one general rule that holds across all scenarios. Use when designing or reviewing policies, workflows, or specs.
-version: 2.2.5
+version: 2.2.7
 ---
 
 # Invariant principle
@@ -16,6 +16,8 @@ Solve a class of problems with one General Rule built from an always-true outcom
 - **Guardrail:** A check, approval, or record that stops a harm the Invariant does not cover. Any Guardrail you write or change must be its own General Rule, built with these same steps.
 
 ## Steps
+
+**When reviewing a proposed General Rule:** Run steps 1 and 5 on its exact wording, then check steps 6 and 7. Keep the General Rule as written when it passes.
 
 ### 1. Scenarios
 - **Known scenarios:** List every scenario the rule needs to handle, covering both scenarios to allow and scenarios to stop. Write one line per scenario stating what happens and what should happen.
@@ -47,18 +49,12 @@ Solve a class of problems with one General Rule built from an always-true outcom
 
 ### 6. Delete
 - Delete every One-off Path and every sentence the General Rule makes redundant.
-- Delete a Guardrail only when you can name **the harm it stops** and **what in the General Rule stops that same harm**.
+- Delete a Guardrail only when you can name **the harm it stops** and **what in the General Rule stops that same harm**, and state both in your reply.
 - **Finish when:** No One-off Path or redundant sentence remains, and each remaining Guardrail stops a harm the General Rule does not stop.
 
 ### 7. One source
 - Write the General Rule in one place only.
 - **Finish when:** Every other place that mentions it links to that single source instead of restating the General Rule.
-
-## Output
-
-Present what changes: the General Rule, what it removes, and any Guardrail deleted with what stops that harm now. If you split, show why one rule could not cover both groups.
-
-**When reviewing a proposed General Rule:** Run steps 1 and 5 on its exact wording, then check steps 6 and 7. Keep the General Rule as written when it passes.
 
 ## Warning signs
 
