@@ -1,7 +1,7 @@
 ---
 name: invariant-principle
 description: Replace multiple one-off solutions with one general rule that holds across all scenarios. Use when designing or reviewing policies, workflows, or specs.
-version: 2.2.2
+version: 2.2.3
 ---
 
 # Invariant principle
@@ -50,7 +50,7 @@ Solve a class of problems with one General Rule built from an always-true outcom
 - Delete a Guardrail only when you can name **the harm it stops** and **what in the General Rule stops that same harm**.
 - **Finish when:** No One-off Path or redundant sentence remains, and each remaining Guardrail stops a harm the General Rule does not stop.
 
-### 7. Once
+### 7. One source
 - Write the General Rule in one place only.
 - **Finish when:** Every other place that mentions it links to that single source instead of restating the General Rule.
 

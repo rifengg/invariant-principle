@@ -1,5 +1,5 @@
 {
   "name": "invariant-principle",
   "description": "Replace multiple one-off solutions with one general rule that holds across all scenarios. Use when designing or reviewing policies, workflows, or specs.",
-  "version": "2.2.2"
+  "version": "2.2.3"
 }
