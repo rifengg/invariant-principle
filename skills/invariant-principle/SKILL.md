@@ -1,7 +1,7 @@
 ---
 name: invariant-principle
 description: Replace multiple one-off solutions with one general rule that holds across all scenarios. Use when designing or reviewing policies, workflows, or specs.
-version: 2.2.3
+version: 2.2.5
 ---
 
 # Invariant principle
@@ -56,23 +56,17 @@ Solve a class of problems with one General Rule built from an always-true outcom
 
 ## Output
 
-Return:
-- The **General Rule**
-- Any **causes removed** in step 2
-- The **One-off Paths deleted**
-- Each **Guardrail** kept or deleted, with the harm it stops
-- The **walked scenarios**
-- **If you split:** Every group, plus each pair's shared-cause Invariant and the scenario that fails it
+Present what changes: the General Rule, what it removes, and any Guardrail deleted with what stops that harm now. If you split, show why one rule could not cover both groups.
 
 **When reviewing a proposed General Rule:** Run steps 1 and 5 on its exact wording, then check steps 6 and 7. Keep the General Rule as written when it passes.
 
 ## Warning signs
 
-Each sign points to a missing Invariant. When you see one, go back to step 2.
+Each sign points to a One-off Path where the Invariant is missing or wrong. When you see one, go back to step 1 and add the scenario behind it.
 
-- An option exists only after a set number of failures.
-- A fix adds lines to fix lines that the previous fix added.
-- A review round finds new gaps in the previous fix.
+- **Failure count replaces a check:** A rule waits for a set number of failures when a direct check would show the cause at the first failure (e.g. sending a technician only after three failed router restarts, instead of sending one as soon as a line test shows a fault).
+- **Fix breaks another scenario:** A fix for one scenario breaks another, because no single rule covers both (e.g. after an accidental deletion, removing everyone's delete button, which blocks routine cleanup, instead of sending every deleted file to a recycle bin first).
+- **Same failure returns:** After a fix, a similar scenario still fails for the same reason, because the fix covered only the first scenario (e.g. adding a login check to one exposed page, only for another page to be exposed, instead of every page requiring login unless marked public).
 
 ## Example
 
