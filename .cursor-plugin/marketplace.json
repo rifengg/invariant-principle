@@ -1,0 +1,13 @@
+{
+  "name": "invariant-principle",
+  "owner": {
+    "name": "Rifeng Gao"
+  },
+  "plugins": [
+    {
+      "name": "invariant-principle",
+      "source": ".",
+      "description": "Replace multiple one-off solutions with one general rule that holds across all scenarios. Use when designing or reviewing policies, workflows, or specs."
+    }
+  ]
+}
